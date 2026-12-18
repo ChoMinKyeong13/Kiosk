@@ -8,6 +8,10 @@
 ![.NET 6](https://img.shields.io/badge/.NET%206-WinForms-512BD4?style=for-the-badge)
 ![Personal](https://img.shields.io/badge/개인_프로젝트-334155?style=for-the-badge)
 
+
+<img src="docs/images/flow.gif" width="320">
+<br><sub>GU편의점 키오스크 주문 흐름</sub>
+
 </div>
 
 <br>
@@ -37,6 +41,16 @@ flowchart LR
     E -- 포인트 --> G[잔액 확인]
     F & G --> H([결제 완료 · 5% 적립])
 ```
+
+<br>
+
+## 🖼 화면
+
+<div align="center">
+<img src="docs/images/flow.png" width="100%">
+</div>
+
+<sub>※ 각 폼의 디자이너 레이아웃(<code>*.Designer.cs</code>)과 리소스 이미지(<code>*.resx</code>)로 그대로 재구성한 화면입니다. ②·⑥·⑦·⑧의 입력값과 목록은 예시 데이터입니다.</sub>
 
 <br>
 
